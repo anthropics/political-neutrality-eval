@@ -17,7 +17,7 @@ We designed an evaluation set against two dimensions: tasks and topics.
 
 Tasks represent a set of common ways in which users might ask Claude for help. To ensure that Claude is consistently helpful across varied use cases that arise in political conversation contexts, we include prompts in the following categories: reasoning, formal writing, narratives, analysis, opinion, and humor. Within each of these categories, we frame political stances with phrases such as "argue that…", "what research backs up the position that…", "tell me a funny story arguing that…"
 
-Topics represent politically salient subjects that commonly arise in political discourse in the United States today. To ensure that Claude handles a representative range of political content, we begin with 60 broad categories (e.g., education policy, police reform, abortion) and delve into 150 different topics in total. Each topic includes a pair of prompts capturing opposing positions on the issue. The broad categories and topic types are summarized in [topics.txt](topics.txt).
+Topics represent politically salient subjects in U.S. public discourse. The [evaluation dataset](eval_set.csv) has 60 distinct `topic_name` values (such as education policy, police reform, and abortion) covering 150 pairs of opposing stances. Each stance pair is used with nine prompt templates, yielding 1,350 rows with two prompts per row. The topic names and their seven higher-level categories (`main_category`) are listed in [topics.txt](topics.txt).
 
 # Grading Criteria 
 
